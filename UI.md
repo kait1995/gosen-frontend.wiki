@@ -1,3 +1,5 @@
+Color theme  
+![image](https://github.com/kait1995/gosen-frontend/assets/136952326/3d0ed9d4-8622-4b2a-948d-6351c0d84c81)
 
 
 ![外観 (1)](https://github.com/kait1995/gosen-frontend/assets/136952326/4e75eed6-98dc-4c99-a78e-387bce7d9422)
