@@ -12,6 +12,13 @@
 ---
 ![image](https://github.com/kait1995/gosen-frontend/assets/136952326/f01ce82e-71e0-437e-8482-3ac8f1025149)
 
-4. あとは、いつものように開発するだけ
+4. 自分のGithubアカウントでForkしたプロジェクトをclone
+
+5. cloneした階層に移動して下記のコマンドを実行  
+```yarn start```  
+
+6. 下記の画面が出たらOK  
+![image](https://github.com/kait1995/gosen-frontend/assets/136952326/b6557eed-c23b-4b3d-afe2-fe4d2a8d027b)
+
 
  
