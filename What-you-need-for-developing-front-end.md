@@ -1,5 +1,6 @@
 1. Node.js  
 https://nodejs.org/ja/download
+https://github.com/nodesource/distributions#debinstall
 
 2. VSCode  
 https://code.visualstudio.com/download
