@@ -1,10 +1,10 @@
 1. Install git-filter-repo  
 sudo apt install git-filter-repo
 
-2. Clone target project
+2. Clone target project  
 git clone YOUR_REPOSITORY_ADDRESS
 
-3. Check the history of commits
+3. Check the history of commits  
 cd YOUR_CLONED_PROJECT_FROM_REPOSITORY  
 git log
 
