@@ -26,3 +26,6 @@ git push --set-upstream origin BRANCH_NAME
 8. Check the changed history of commits  
 cd YOUR_CLONED_PROJECT_FROM_REPOSITORY  
 git log
+
+also you need to see the listed below.  
+https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/setting-your-commit-email-address
