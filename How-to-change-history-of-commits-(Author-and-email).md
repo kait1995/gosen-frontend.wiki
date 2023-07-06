@@ -9,7 +9,7 @@ cd YOUR_CLONED_PROJECT_FROM_REPOSITORY
 git log
 
 4. Make a mailmap file to replace the history   
-echo "new_author <new_email@example.com> old_author <old_email@example.com>" >> mailmap
+echo "new_author <new_email@example.com> old_author <old_email@example.com>"  >>  mailmap
 
 5. Change the history of commits  
 cd YOUR_CLONED_PROJECT_FROM_REPOSITORY  
